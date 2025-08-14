@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/gameover.css" type="text/css" />
+    <title>Game Over</title>
+</head>
+<body>
+    <section>
+        <div class="container">
+                <h1> Game Over! You Have 100+ Missed Holes!</h1>
+                <a class="button" href="index.html">New Game</a>
+        </div>
+    </section>
+
+    <audio class="wompwomp">
+        <!-- Plays if  you lost the game -->
+        <source  src="sounds/wah-wah-sad-trombone-6347.mp3" type="audio/mp3">
+    </audio>
+  
+    <script type="text/javascript">
+        const womp_sound = document.querySelector(".wompwomp");
+        womp_sound.play();
+    </script>
+
+</body>
+</html>

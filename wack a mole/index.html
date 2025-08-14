@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css" type="text/css">
+    <title>Wack a mole</title>
+</head>
+<body>
+    
+
+    <section class="main">
+
+
+            <audio class="whacksound">
+               <source src="sounds/whack03-87840.mp3" type="audio/mp3"> 
+               Your Browser Does Not Support Audio
+            </audio>
+
+            <audio class="mole-hit">
+               <source src="sounds/punch-03-352040.mp3" type="audio/mp3"> 
+               Your Browser Does Not Support Audio
+            </audio>
+
+
+            <audio class="level-up">
+               <source src="sounds/cute-level-up-3-189853.mp3" type="audio/mp3"> 
+               Your Browser Does Not Support Audio
+            </audio>
+
+
+            <div class="cursor-custom"></div>      
+            <div class="score">
+                <div class="main-score">
+                   <p class="score-text">0</p>
+                </div>
+
+                <div class="holes-hitten">
+                    <p class="holes-score">0</p>
+                </div>
+
+               <div class="level-status">
+                    <p class="status-text">0</p>
+                </div>
+
+                <div class="holes-missed">
+                    <p>Missed: <i class="missed-text">0</i></p>
+                </div>
+            </div>
+
+
+            <div class="contain-hole">
+               <div class="hole">
+                  <img src="images/mole.png" class="mole hidden" alt="mole image"/>
+               </div>
+
+               <div class="hole">
+                  <img src="images/mole.png" class="mole hidden" alt="mole image"/>
+               </div>
+
+               <div class="hole">
+                  <img src="images/mole.png" class="mole hidden" alt="mole image"/>
+               </div>    
+            </div>
+
+
+            
+            <div class="contain-hole">
+               <div class="hole">
+                  <img src="images/mole.png" class="mole hidden" alt="mole image"/>
+               </div>
+
+               <div class="hole">
+                  <img src="images/mole.png" class="mole hidden" alt="mole image"/>
+               </div>
+
+               <div class="hole">
+                  <img src="images/mole.png" class="mole hidden" alt="mole image"/>
+               </div>    
+            </div>
+
+
+            
+            <div class="contain-hole">
+               <div class="hole">
+                  <img src="images/mole.png" class="mole hidden" alt="mole image"/>
+               </div>
+
+               <div class="hole">
+                  <img src="images/mole.png" class="mole hidden" alt="mole image"/>
+               </div>
+
+               <div class="hole">
+                  <img src="images/mole.png" class="mole hidden" alt="mole image"/>
+               </div>    
+            </div>
+       
+        
+         </div>
+    </section>
+    
+    <script src="scripts/script.js"></script>
+    <script src="scripts/cursor.js"></script>
+    <script src="scripts/music.js"></script>
+    <script src="scripts/holesmissed.js"></script>
+</body>
+</html>
